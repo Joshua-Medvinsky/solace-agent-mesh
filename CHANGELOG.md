@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.26.2](https://github.com/SolaceLabs/solace-agent-mesh/compare/1.26.1...1.26.2) (2026-05-27)
+
+
+### Bug Fixes
+
+* **DATAGO-130049:** workflow node agents hallucinate tool name instead of using inline artifact block ([#1551](https://github.com/SolaceLabs/solace-agent-mesh/issues/1551)) ([38d337c](https://github.com/SolaceLabs/solace-agent-mesh/commit/38d337c275c8e234cbecedcf43228fc2f1cc58ae))
+
 ## [1.26.1](https://github.com/SolaceLabs/solace-agent-mesh/compare/1.26.0...1.26.1) (2026-05-25)
 
 
